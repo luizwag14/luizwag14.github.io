@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meu Linktree</title>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: url('patu-02.jpg') no-repeat center center fixed;
+        background-size: cover;
+        margin: 0;
+        padding: 40px 20px; /* espaço para não colar nas bordas */
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        min-height: 100vh;
+        color: #fff;
+    }
+
+    /* Container agora é apenas organizador (sem fundo) */
+    .container {
+        text-align: center;
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .profile img {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 4px solid #fff;
+    }
+
+    .name {
+        font-size: 22px;
+        font-weight: bold;
+        margin-top: 10px;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+    }
+
+    .bio {
+        font-size: 14px;
+        color: #ddd;
+        margin-bottom: 20px;
+        text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+    }
+
+    /* ====== LINKS EM COLUNA ====== */
+    .links {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 15px;
+        align-items: center;
+    }
+
+    .links a {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        width: 260px;
+        padding: 10px 15px;
+        border: 2px solid #fff;
+        border-radius: 30px;
+        color: #fff;
+        text-decoration: none;
+        font-size: 16px;
+        gap: 12px;
+
+        /* 👉 BOTÕES COM FUNDO INDIVIDUAL SEMI-TRANSPARENTE */
+        background: rgba(0, 0, 0, 0.35);
+        backdrop-filter: blur(3px);
+
+        transition: 0.3s;
+    }
+
+    .links a i {
+        font-size: 20px;
+        width: 24px;
+        text-align: center;
+    }
+
+    .links a:hover {
+        background: rgba(255, 255, 255, 0.25);
+        transform: scale(1.05);
+    }
+
+    audio {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .footer {
+        margin-top: 20px;
+        font-size: 12px;
+        color: #ccc;
+        text-shadow: 1px 1px 2px rgba(0,0,0,0.4);
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="profile">
+        <img src="eu.png" alt="Foto de perfil">
+    </div>
+
+    <div class="name">Luiz Wagner</div>
+    <div class="bio">Matemática – UERN | Pós-graduação em Educação Matemática – IFRN</div>
+
+    <div class="links">
+        <a href="https://www.youtube.com/@LuizWagner83" target="_blank">
+            <i class="fab fa-youtube"></i> YouTube
+        </a>
+
+        <a href="https://www.instagram.com/luizwag_/" target="_blank">
+            <i class="fab fa-instagram"></i> Instagram
+        </a>
+
+        <a href="https://wa.me/5584998431658" target="_blank">
+            <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+        <a href="https://t.me/+5584998431658" target="_blank">
+            <i class="fab fa-telegram-plane"></i> Telegram
+        </a>
+        <a href="https://www.linkedin.com/in/luizwag14" target="_blank">
+            <i class="fab fa-linkedin-in"></i> LinkedIn
+        </a>
+
+        <a href="https://x.com/luizwag_" target="_blank">
+            <i class="fab fa-x-twitter"></i> X (Twitter)
+        </a>
+
+        <a href="mailto:luiz.wag14@gmail.com">
+            <i class="fas fa-envelope"></i> E-mail
+        </a>
+
+       
+    </div>
+
+    <audio controls controlsList="nodownload">
+      <source src="Stereophonics-Maybe-Tomorrow.mp3" type="audio/mpeg">
+      Seu navegador não suporta áudio.
+    </audio>
+
+    <div class="footer">
+        © 2026 Luiz Wagner
+    </div>
+</div>
+
+</body>
+</html>
